@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-05T19:23:16.242Z",
+  "updatedAt": "2026-12-04T08:56:32.098Z",
   "decks": [
     {
       "title": "What’s new with openSUSE",
@@ -324,6 +324,15 @@
       "filename": "fosscomm-2026-self-hosted-trading-infrastructure-on-opensus-douglas-demaio.pdf",
       "url": "https://opensuse.github.io/slides/presentations/fosscomm-2026-self-hosted-trading-infrastructure-on-opensus-douglas-demaio.pdf",
       "addedAt": "2026-11-05T19:23:15.835Z"
+    },
+    {
+      "title": "Make NoNewPrivs the system-wide default",
+      "speaker": "Thorsten Kukuk",
+      "event": "openSUSE Conference 2026",
+      "eventKey": "opensuse-conference-2026",
+      "filename": "opensuse-conference-2026-make-nonewprivs-the-system-wide-default-thorsten-kukuk.pdf",
+      "url": "https://opensuse.github.io/slides/presentations/opensuse-conference-2026-make-nonewprivs-the-system-wide-default-thorsten-kukuk.pdf",
+      "addedAt": "2026-12-04T08:56:31.825Z"
     }
   ]
 }
