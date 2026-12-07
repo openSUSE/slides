@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:56:32.098Z",
+  "updatedAt": "2026-12-07T13:25:06.320Z",
   "decks": [
     {
       "title": "What’s new with openSUSE",
@@ -333,6 +333,15 @@
       "filename": "opensuse-conference-2026-make-nonewprivs-the-system-wide-default-thorsten-kukuk.pdf",
       "url": "https://opensuse.github.io/slides/presentations/opensuse-conference-2026-make-nonewprivs-the-system-wide-default-thorsten-kukuk.pdf",
       "addedAt": "2026-12-04T08:56:31.825Z"
+    },
+    {
+      "title": "Coordinated disclosure is dead. Is it? Should it be?",
+      "speaker": "Johannes Segitz",
+      "event": "openSUSE Conference 2026",
+      "eventKey": "opensuse-conference-2026",
+      "filename": "opensuse-conference-2026-coordinated-disclosure-is-dead-is-it-should-i-johannes-segitz.pdf",
+      "url": "https://opensuse.github.io/slides/presentations/opensuse-conference-2026-coordinated-disclosure-is-dead-is-it-should-i-johannes-segitz.pdf",
+      "addedAt": "2026-12-07T13:25:06.026Z"
     }
   ]
 }
