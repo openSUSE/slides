@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:25:06.320Z",
+  "updatedAt": "2026-12-22T08:55:29.512Z",
   "decks": [
     {
       "title": "What’s new with openSUSE",
@@ -342,6 +342,15 @@
       "filename": "opensuse-conference-2026-coordinated-disclosure-is-dead-is-it-should-i-johannes-segitz.pdf",
       "url": "https://opensuse.github.io/slides/presentations/opensuse-conference-2026-coordinated-disclosure-is-dead-is-it-should-i-johannes-segitz.pdf",
       "addedAt": "2026-12-07T13:25:06.026Z"
+    },
+    {
+      "title": "OBS-git migration from a user perspective",
+      "speaker": "Axel Braun",
+      "event": "openSUSE Conference 2026",
+      "eventKey": "opensuse-conference-2026",
+      "filename": "opensuse-conference-2026-obs-git-migration-from-a-user-perspective-axel-braun.pdf",
+      "url": "https://opensuse.github.io/slides/presentations/opensuse-conference-2026-obs-git-migration-from-a-user-perspective-axel-braun.pdf",
+      "addedAt": "2026-12-22T08:55:29.283Z"
     }
   ]
 }
